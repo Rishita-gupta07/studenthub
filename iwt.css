@@ -1,0 +1,190 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: whitesmoke;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background-color: midnightblue;
+    color: white;
+    padding: 18px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header h2 {
+    font-size: 26px;
+    letter-spacing: 1px;
+}
+
+nav {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: orange;
+}
+
+#home {
+    background-color: steelblue;
+    color: white;
+    text-align: center;
+    padding: 85px 20px;
+}
+
+#home h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+#home p {
+    font-size: 17px;
+    max-width: 750px;
+    margin: 0 auto 25px;
+    color: white;
+}
+
+#home a {
+    display: inline-block;
+    background-color: white;
+    color: midnightblue;
+    padding: 10px 22px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+#home a:hover {
+    background-color: lightyellow;
+    transform: translateY(-3px);
+}
+
+section {
+    padding: 55px 7%;
+    text-align: center;
+}
+
+section h2 {
+    color: midnightblue;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+section > p {
+    color: dimgray;
+    margin-bottom: 25px;
+}
+
+#materials div,
+#assignments div {
+    display: inline-block;
+    background-color: white;
+    width: 280px;
+    padding: 25px 20px;
+    margin: 12px;
+    border: 1px solid lightgray;
+    border-radius: 8px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+#materials div:hover,
+#assignments div:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px lightgray;
+}
+
+#materials h3,
+#assignments h3 {
+    color: steelblue;
+    margin-bottom: 10px;
+}
+
+#exams {
+    background-color: lavender;
+}
+
+#announcements {
+    background-color: white;
+}
+
+#planner {
+    background-color: lavender;
+}
+
+#contact {
+    background-color: white;
+}
+
+@media screen and (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    #home {
+        padding: 60px 20px;
+    }
+
+    #home h1 {
+        font-size: 30px;
+    }
+
+    section {
+        padding: 40px 5%;
+    }
+
+    #materials div,
+    #assignments div {
+        width: 90%;
+        margin: 10px auto;
+    }
+}
+
+@media screen and (max-width: 480px) {
+
+    header h2 {
+        font-size: 23px;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #home h1 {
+        font-size: 26px;
+    }
+
+    section h2 {
+        font-size: 24px;
+    }
+}
